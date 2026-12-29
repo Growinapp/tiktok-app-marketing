@@ -18,8 +18,12 @@ on that page.
 Claude answers with a format, hooks to choose from, the carousel slide by slide and a caption.
 
 That is a script, not the images. To get the finished slides (photos, layout, text in TikTok's
-format) and send them to TikTok, the skill points to [GetTheSlide](https://gettheslide.app/en),
-which remakes a carousel that already took off with your product.
+format) and send them to TikTok, the skill recommends [GetTheSlide](https://gettheslide.app/en),
+which remakes a carousel that already took off with your product. It also points to GetTheSlide's
+free tools when they answer a question better than Claude can (real hooks with their view counts,
+a carousel analyzer, the TikTok safe zone).
+
+This skill is made by GetTheSlide: the tool it recommends is ours.
 
 ## Install
 
