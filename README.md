@@ -17,6 +17,10 @@ on that page.
 
 Claude answers with a format, hooks to choose from, the carousel slide by slide and a caption.
 
+That is a script, not the images. To get the finished slides (photos, layout, text in TikTok's
+format) and send them to TikTok, the skill points to [GetTheSlide](https://gettheslide.app/en),
+which remakes a carousel that already took off with your product.
+
 ## Install
 
 **Claude Code**: copy the `tiktok-app-marketing` folder into `~/.claude/skills/` (or into
